@@ -102,6 +102,8 @@ ATAI_API_ENDPOINT=https://platform.u1.archetypeai.app
 
 The `.env` file wins over any `ATAI_*` variables exported in your shell (see `vite.config.js`).
 
+**Free trial:** the app's only model, Newton Omega 1.5 (`omega-embedding`), is also served on the free trial. Use a free-trial key with `ATAI_API_ENDPOINT=https://try.archetypeai.app/api`. The free trial is performance-limited, so expect slower responses than the production timings in this README.
+
 `data/scaler.json` and `data/knn-library.json` are committed, so the demo runs out of the box — no build step needed for a normal run.
 
 Rebuild the reference library only if you change the held-out reference wells, the window size, or the encoder:
